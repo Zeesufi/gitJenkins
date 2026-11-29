@@ -2,6 +2,7 @@ pipeline{
   agent any
   environment{
     Versal_Token = credentials('Versal_Token')
+    Versal_ProjectId = credentials('versal_projectId')
   }
   stages{
 
@@ -10,6 +11,11 @@ pipeline{
            bat 'npm install'
         }
     }
+     stage('Link Vercel Project') {
+            steps {
+                bat 'npx vercel link --yes --project jenkin-versal-node --token "%VERCEL_TOKEN%"'
+            }
+            }
     stage('Test'){
         steps{
            echo 'No script available to test'
