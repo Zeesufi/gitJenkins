@@ -13,7 +13,7 @@ pipeline{
     }
      stage('Link Vercel Project') {
             steps {
-                bat 'npx vercel link --yes --project jenkin-versal-node --token "%VERCEL_TOKEN%"'
+                bat 'npx vercel link --yes --project jenkin-versal-node --token "%Versal_Token%"'
             }
             }
     stage('Test'){
