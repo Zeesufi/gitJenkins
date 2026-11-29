@@ -17,7 +17,7 @@ pipeline{
     }
      stage('Deploy'){
         steps{
-           bat 'npx vercel --prod --token "%Versal_Token%" --yes'
+           bat 'npx vercel --prod --token "%Versal_Token%" --yes --name jenkin-versal-node'
         }
     }
 
